@@ -1,0 +1,74 @@
+id: io.github.abukaram01.loop2gif
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: loop2gif
+
+# The app switches language itself, so every translation must stay in the app
+# instead of being split into the .Locale extension.
+separate-locales: false
+
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - /lib/*.a
+
+modules:
+  - name: dav1d
+    buildsystem: meson
+    config-opts:
+      - -Denable_tools=false
+      - -Denable_tests=false
+      - -Denable_examples=false
+    sources:
+      - type: git
+        url: https://github.com/videolan/dav1d.git
+        tag: 1.6.0
+        commit: fea5342874fecce9020b0580073962b1e4999b15
+        x-checker-data:
+          type: git
+          tag-pattern: ^([\d.]+)$
+
+  # Minimal LGPL build: software decoders, GIF encoder and the filters used by the app.
+  - name: ffmpeg
+    config-opts:
+      - --disable-everything
+      - --disable-autodetect
+      - --disable-doc
+      - --disable-debug
+      - --disable-network
+      - --disable-avdevice
+      - --enable-ffmpeg
+      - --enable-ffprobe
+      - --disable-ffplay
+      - --enable-libdav1d
+      - --enable-protocol=file,pipe
+      - --enable-demuxer=mov,matroska,avi,mpegts,mpegps,flv,ogg,asf,gif,mpegvideo,h264,hevc,ivf
+      - --enable-parser=h264,hevc,vp8,vp9,av1,mpeg4video,mpegvideo,vc1
+      - --enable-decoder=h264,hevc,vp8,vp9,libdav1d,mpeg4,mpeg2video,mpeg1video,msmpeg4v3,wmv3,vc1,theora,prores,mjpeg,gif,rawvideo
+      - --enable-encoder=gif
+      - --enable-muxer=gif
+      - --enable-filter=buffer,buffersink,format,null,scale,fps,crop,split,palettegen,paletteuse,transpose,hflip,vflip
+    cleanup:
+      - /share/ffmpeg
+    sources:
+      - type: git
+        url: https://github.com/FFmpeg/FFmpeg.git
+        tag: n8.1.4
+        commit: b591b1fc0f69af869a2462963b96ef8aeeb456b6
+        x-checker-data:
+          type: git
+          tag-pattern: ^n(8\.[\d.]+)$
+
+  - name: loop2gif
+    buildsystem: meson
+    sources:
+      # Flathub: replace with the git source (url, tag, commit) of a release.
+      - type: dir
+        path: .

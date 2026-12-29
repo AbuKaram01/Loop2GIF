@@ -1,0 +1,426 @@
+# Japanese translation of Loop2GIF.
+# Copyright (C) 2026 AbuKaram01
+# This file is distributed under the same license as the loop2gif package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: loop2gif 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/abukaram01/loop2gif/issues\n"
+"POT-Creation-Date: 2026-12-30 19:25+0000\n"
+"PO-Revision-Date: 2026-12-30 18:00+0000\n"
+"Last-Translator: AbuKaram01 <abukaram01@proton.me>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/loop2gif/app_info.py:13
+msgid "Turn a video clip into a GIF, fast."
+msgstr "動画クリップをすばやく GIF に変換します。"
+
+#: src/loop2gif/core/timecode.py:50
+msgid "Use seconds, MM:SS or HH:MM:SS"
+msgstr "秒、MM:SS、または HH:MM:SS で入力してください"
+
+#: src/loop2gif/core/timecode.py:55
+msgid "Minutes and seconds must be below 60"
+msgstr "分と秒は 60 未満にしてください"
+
+#: src/loop2gif/core/validation.py:21
+#, python-brace-format
+msgid "Duration must be between {minimum} and {maximum} seconds"
+msgstr "長さは {minimum} 秒から {maximum} 秒の間にしてください"
+
+#: src/loop2gif/core/validation.py:26
+#, python-brace-format
+msgid "Width must be between {minimum} and {maximum} pixels"
+msgstr "幅は {minimum} ピクセルから {maximum} ピクセルの間にしてください"
+
+#: src/loop2gif/core/validation.py:29
+#, python-brace-format
+msgid "Frame rate must be between {minimum} and {maximum} frames per second"
+msgstr "フレームレートは毎秒 {minimum} から {maximum} フレームの間にしてください"
+
+#: src/loop2gif/core/validation.py:40
+msgid "The video file was not found"
+msgstr "動画ファイルが見つかりません"
+
+#: src/loop2gif/core/validation.py:50
+msgid "Start time cannot be negative"
+msgstr "開始時間を負の値にすることはできません"
+
+#: src/loop2gif/core/validation.py:52
+msgid "The start time is past the end of the video"
+msgstr "開始時間が動画の終わりを過ぎています"
+
+#: src/loop2gif/core/validation.py:57
+msgid "Crop width and height must be greater than zero"
+msgstr "切り抜きの幅と高さは 0 より大きくしてください"
+
+#: src/loop2gif/core/validation.py:60
+#, python-brace-format
+msgid "The crop area is outside the video ({width}×{height})"
+msgstr "切り抜き範囲が動画の外にあります ({width}×{height})"
+
+#: src/loop2gif/services/conversion.py:25
+msgid "FFmpeg was not found. Install it and make sure it is on PATH."
+msgstr "FFmpeg が見つかりません。インストールして PATH に含まれていることを確認してください。"
+
+#: src/loop2gif/services/conversion.py:26
+msgid "FFmpeg failed."
+msgstr "FFmpeg が失敗しました。"
+
+#: src/loop2gif/ui/action_bar.py:20
+msgid "Analyzing colors…"
+msgstr "色を解析しています…"
+
+#: src/loop2gif/ui/action_bar.py:37
+msgid "Create GIF"
+msgstr "GIF を作成"
+
+#: src/loop2gif/ui/action_bar.py:70
+#, python-brace-format
+msgid "Encoding… {percent}"
+msgstr "エンコード中… {percent}"
+
+#: src/loop2gif/ui/action_bar.py:82 src/loop2gif/ui/dialogs.py:38
+#: src/loop2gif/ui/file_dialogs.py:41
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/loop2gif/ui/dialogs.py:28
+msgid "Close"
+msgstr "閉じる"
+
+#: src/loop2gif/ui/dialogs.py:35
+msgid "Clear history?"
+msgstr "履歴を消去しますか？"
+
+#: src/loop2gif/ui/dialogs.py:36
+msgid "Only the list is removed. Your GIF files are kept."
+msgstr "削除されるのは一覧だけです。GIF ファイルは残ります。"
+
+#: src/loop2gif/ui/dialogs.py:39
+msgid "Clear"
+msgstr "消去"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/welcome_window.py:36
+msgid "Choose a video"
+msgstr "動画を選択"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/window.py:173
+msgid "Open"
+msgstr "開く"
+
+#: src/loop2gif/ui/file_dialogs.py:23
+msgid "Videos"
+msgstr "動画"
+
+#: src/loop2gif/ui/file_dialogs.py:24
+msgid "All files"
+msgstr "すべてのファイル"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save GIF"
+msgstr "GIF を保存"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save"
+msgstr "保存"
+
+#: src/loop2gif/ui/file_dialogs.py:30
+msgid "GIF images"
+msgstr "GIF 画像"
+
+#: src/loop2gif/ui/history_window.py:35
+#: src/loop2gif/ui/preferences_window.py:104 src/loop2gif/ui/window.py:255
+msgid "History"
+msgstr "履歴"
+
+#: src/loop2gif/ui/history_window.py:61
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Clear history"
+msgstr "履歴を消去"
+
+#: src/loop2gif/ui/history_window.py:104
+msgid "Convert again with these settings"
+msgstr "この設定でもう一度変換"
+
+#: src/loop2gif/ui/history_window.py:110
+msgid "Remove from history"
+msgstr "履歴から削除"
+
+#: src/loop2gif/ui/history_window.py:130
+msgid "No conversions yet"
+msgstr "まだ変換はありません"
+
+#: src/loop2gif/ui/history_window.py:131
+msgid "The GIFs you create appear here."
+msgstr "作成した GIF がここに表示されます。"
+
+#: src/loop2gif/ui/history_window.py:138
+msgid "Today"
+msgstr "今日"
+
+#: src/loop2gif/ui/history_window.py:140
+msgid "Yesterday"
+msgstr "昨日"
+
+#: src/loop2gif/ui/history_window.py:146
+#, python-brace-format
+msgid "{time} · {width} px · {fps} fps · {length} · {size}"
+msgstr "{time} · {width} px · {fps} fps · {length} · {size}"
+
+#: src/loop2gif/ui/history_window.py:155
+msgid "The GIF was moved or deleted"
+msgstr "GIF が移動または削除されました"
+
+#: src/loop2gif/ui/preferences_window.py:33 src/loop2gif/ui/window.py:255
+msgid "Preferences"
+msgstr "設定"
+
+#: src/loop2gif/ui/preferences_window.py:49
+msgid "Appearance"
+msgstr "外観"
+
+#: src/loop2gif/ui/preferences_window.py:56
+msgid "Theme"
+msgstr "テーマ"
+
+#: src/loop2gif/ui/preferences_window.py:57
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Applies immediately"
+msgstr "すぐに反映されます"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Follow system"
+msgstr "システムに従う"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Light"
+msgstr "ライト"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Dark"
+msgstr "ダーク"
+
+#: src/loop2gif/ui/preferences_window.py:69
+msgid "System default"
+msgstr "システムの既定"
+
+#: src/loop2gif/ui/preferences_window.py:71
+msgid "Language"
+msgstr "言語"
+
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Not available during a conversion"
+msgstr "変換中は利用できません"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Save history"
+msgstr "履歴を保存"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Keep a list of the GIFs you create"
+msgstr "作成した GIF の一覧を保持します"
+
+#: src/loop2gif/ui/preferences_window.py:94
+msgid "Clear…"
+msgstr "消去…"
+
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Remove every entry from the list"
+msgstr "一覧のすべての項目を削除します"
+
+#: src/loop2gif/ui/settings_form.py:24
+msgid "Drop a file here or choose one"
+msgstr "ファイルをここにドロップするか選択してください"
+
+#: src/loop2gif/ui/settings_form.py:25
+msgid "Start (seconds, MM:SS or HH:MM:SS)"
+msgstr "開始（秒、MM:SS、HH:MM:SS）"
+
+#: src/loop2gif/ui/settings_form.py:31 src/loop2gif/ui/settings_form.py:128
+msgid "Width"
+msgstr "幅"
+
+#: src/loop2gif/ui/settings_form.py:32
+msgid "Height"
+msgstr "高さ"
+
+#: src/loop2gif/ui/settings_form.py:33
+msgid "X offset"
+msgstr "X オフセット"
+
+#: src/loop2gif/ui/settings_form.py:34
+msgid "Y offset"
+msgstr "Y オフセット"
+
+#: src/loop2gif/ui/settings_form.py:113
+msgid "Video"
+msgstr "動画"
+
+#: src/loop2gif/ui/settings_form.py:114
+msgid "Choose…"
+msgstr "選択…"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Duration"
+msgstr "長さ"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Seconds"
+msgstr "秒"
+
+#: src/loop2gif/ui/settings_form.py:124
+msgid "Clip"
+msgstr "クリップ"
+
+#: src/loop2gif/ui/settings_form.py:128 src/loop2gif/ui/settings_form.py:147
+msgid "Pixels"
+msgstr "ピクセル"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frame rate"
+msgstr "フレームレート"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frames per second"
+msgstr "毎秒のフレーム数"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Bayer dithering"
+msgstr "Bayer ディザリング"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Faster to encode, smaller files"
+msgstr "エンコードが速く、ファイルも小さくなります"
+
+#: src/loop2gif/ui/settings_form.py:136
+msgid "Output"
+msgstr "出力"
+
+#: src/loop2gif/ui/settings_form.py:141
+msgid "Crop"
+msgstr "切り抜き"
+
+#: src/loop2gif/ui/settings_form.py:142
+msgid "Cut a region out of the video before resizing"
+msgstr "サイズ変更の前に動画の一部を切り抜きます"
+
+#: src/loop2gif/ui/welcome_window.py:31
+msgid "Welcome to Loop2GIF"
+msgstr "Loop2GIF へようこそ"
+
+#: src/loop2gif/ui/welcome_window.py:32
+msgid "Turn any video, or just a part of it, into a GIF in seconds."
+msgstr "動画全体でも一部だけでも、数秒で GIF に変換できます。"
+
+#: src/loop2gif/ui/welcome_window.py:38
+msgid ""
+"Drop a video on the window or press Choose. Its size and length are read "
+"automatically."
+msgstr "動画をウィンドウにドロップするか、「選択」を押します。サイズと長さは自動で読み取られます。"
+
+#: src/loop2gif/ui/welcome_window.py:44
+msgid "Set up the clip"
+msgstr "クリップを設定"
+
+#: src/loop2gif/ui/welcome_window.py:45
+msgid ""
+"Pick the start time, duration, width and frame rate. You can also crop a "
+"region."
+msgstr "開始時間、長さ、幅、フレームレートを選びます。一部を切り抜くこともできます。"
+
+#: src/loop2gif/ui/welcome_window.py:49
+msgid "Fast and light"
+msgstr "高速で軽量"
+
+#: src/loop2gif/ui/welcome_window.py:51
+msgid ""
+"Everything is encoded in one pass at low priority, so your computer stays "
+"responsive. A memory estimate warns you before a heavy job."
+msgstr "すべて 1 回のパスで低い優先度でエンコードするため、パソコンの反応は軽快なままです。負荷の高い処理の前にはメモリの見積もりで警告します。"
+
+#: src/loop2gif/ui/welcome_window.py:57
+msgid "History and languages"
+msgstr "履歴と言語"
+
+#: src/loop2gif/ui/welcome_window.py:59
+msgid ""
+"Find your past GIFs in History and convert them again with the same "
+"settings. Change the language in Preferences."
+msgstr "過去の GIF は「履歴」で確認でき、同じ設定でもう一度変換できます。言語は「設定」で変更できます。"
+
+#: src/loop2gif/ui/welcome_window.py:71
+msgid "Welcome"
+msgstr "ようこそ"
+
+#: src/loop2gif/ui/welcome_window.py:81
+msgid "Back"
+msgstr "戻る"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Get Started"
+msgstr "はじめる"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Next"
+msgstr "次へ"
+
+#: src/loop2gif/ui/window.py:36
+#, python-brace-format
+msgid "Needs about {size} of memory. Lower the duration, frame rate or width."
+msgstr "約 {size} のメモリが必要です。長さ、フレームレート、または幅を小さくしてください。"
+
+#: src/loop2gif/ui/window.py:37
+#, python-brace-format
+msgid "Estimated memory: {size}"
+msgstr "推定メモリ: {size}"
+
+#: src/loop2gif/ui/window.py:77
+msgid "Only local files are supported"
+msgstr "ローカルファイルのみ対応しています"
+
+#: src/loop2gif/ui/window.py:88
+msgid "The original video was not found"
+msgstr "元の動画が見つかりません"
+
+#: src/loop2gif/ui/window.py:124
+msgid "The output cannot replace the input video"
+msgstr "出力で元の動画を置き換えることはできません"
+
+#: src/loop2gif/ui/window.py:135
+msgid "Could not start FFmpeg"
+msgstr "FFmpeg を起動できませんでした"
+
+#: src/loop2gif/ui/window.py:161
+msgid "Canceled"
+msgstr "キャンセルしました"
+
+#: src/loop2gif/ui/window.py:163
+msgid "Could not create the GIF"
+msgstr "GIF を作成できませんでした"
+
+#: src/loop2gif/ui/window.py:169
+msgid "Could not save the GIF"
+msgstr "GIF を保存できませんでした"
+
+#: src/loop2gif/ui/window.py:172
+#, python-brace-format
+msgid "GIF saved · {size}"
+msgstr "GIF を保存しました · {size}"
+
+#: src/loop2gif/ui/window.py:258
+msgid "Welcome Guide"
+msgstr "ウェルカムガイド"
+
+#: src/loop2gif/ui/window.py:258
+msgid "About Loop2GIF"
+msgstr "Loop2GIF について"
+
+#: src/loop2gif/ui/window.py:260
+msgid "Quit"
+msgstr "終了"

@@ -1,0 +1,12 @@
+src/loop2gif/app_info.py
+src/loop2gif/core/timecode.py
+src/loop2gif/core/validation.py
+src/loop2gif/services/conversion.py
+src/loop2gif/ui/action_bar.py
+src/loop2gif/ui/dialogs.py
+src/loop2gif/ui/file_dialogs.py
+src/loop2gif/ui/history_window.py
+src/loop2gif/ui/preferences_window.py
+src/loop2gif/ui/settings_form.py
+src/loop2gif/ui/welcome_window.py
+src/loop2gif/ui/window.py

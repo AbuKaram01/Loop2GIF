@@ -1,0 +1,435 @@
+# Hindi translation of Loop2GIF.
+# Copyright (C) 2026 AbuKaram01
+# This file is distributed under the same license as the loop2gif package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: loop2gif 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/abukaram01/loop2gif/issues\n"
+"POT-Creation-Date: 2026-12-30 19:25+0000\n"
+"PO-Revision-Date: 2026-12-30 18:00+0000\n"
+"Last-Translator: AbuKaram01 <abukaram01@proton.me>\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/loop2gif/app_info.py:13
+msgid "Turn a video clip into a GIF, fast."
+msgstr "वीडियो क्लिप को तेज़ी से GIF में बदलें।"
+
+#: src/loop2gif/core/timecode.py:50
+msgid "Use seconds, MM:SS or HH:MM:SS"
+msgstr "सेकंड, MM:SS या HH:MM:SS का उपयोग करें"
+
+#: src/loop2gif/core/timecode.py:55
+msgid "Minutes and seconds must be below 60"
+msgstr "मिनट और सेकंड 60 से कम होने चाहिए"
+
+#: src/loop2gif/core/validation.py:21
+#, python-brace-format
+msgid "Duration must be between {minimum} and {maximum} seconds"
+msgstr "अवधि {minimum} से {maximum} सेकंड के बीच होनी चाहिए"
+
+#: src/loop2gif/core/validation.py:26
+#, python-brace-format
+msgid "Width must be between {minimum} and {maximum} pixels"
+msgstr "चौड़ाई {minimum} से {maximum} पिक्सेल के बीच होनी चाहिए"
+
+#: src/loop2gif/core/validation.py:29
+#, python-brace-format
+msgid "Frame rate must be between {minimum} and {maximum} frames per second"
+msgstr "फ़्रेम दर {minimum} से {maximum} फ़्रेम प्रति सेकंड के बीच होनी चाहिए"
+
+#: src/loop2gif/core/validation.py:40
+msgid "The video file was not found"
+msgstr "वीडियो फ़ाइल नहीं मिली"
+
+#: src/loop2gif/core/validation.py:50
+msgid "Start time cannot be negative"
+msgstr "प्रारंभ समय ऋणात्मक नहीं हो सकता"
+
+#: src/loop2gif/core/validation.py:52
+msgid "The start time is past the end of the video"
+msgstr "प्रारंभ समय वीडियो के अंत से आगे है"
+
+#: src/loop2gif/core/validation.py:57
+msgid "Crop width and height must be greater than zero"
+msgstr "क्रॉप की चौड़ाई और ऊँचाई शून्य से अधिक होनी चाहिए"
+
+#: src/loop2gif/core/validation.py:60
+#, python-brace-format
+msgid "The crop area is outside the video ({width}×{height})"
+msgstr "क्रॉप क्षेत्र वीडियो के बाहर है ({width}×{height})"
+
+#: src/loop2gif/services/conversion.py:25
+msgid "FFmpeg was not found. Install it and make sure it is on PATH."
+msgstr ""
+"FFmpeg नहीं मिला। इसे इंस्टॉल करें और सुनिश्चित करें कि यह PATH में है।"
+
+#: src/loop2gif/services/conversion.py:26
+msgid "FFmpeg failed."
+msgstr "FFmpeg विफल रहा।"
+
+#: src/loop2gif/ui/action_bar.py:20
+msgid "Analyzing colors…"
+msgstr "रंगों का विश्लेषण हो रहा है…"
+
+#: src/loop2gif/ui/action_bar.py:37
+msgid "Create GIF"
+msgstr "GIF बनाएँ"
+
+#: src/loop2gif/ui/action_bar.py:70
+#, python-brace-format
+msgid "Encoding… {percent}"
+msgstr "एन्कोड हो रहा है… {percent}"
+
+#: src/loop2gif/ui/action_bar.py:82 src/loop2gif/ui/dialogs.py:38
+#: src/loop2gif/ui/file_dialogs.py:41
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: src/loop2gif/ui/dialogs.py:28
+msgid "Close"
+msgstr "बंद करें"
+
+#: src/loop2gif/ui/dialogs.py:35
+msgid "Clear history?"
+msgstr "इतिहास साफ़ करें?"
+
+#: src/loop2gif/ui/dialogs.py:36
+msgid "Only the list is removed. Your GIF files are kept."
+msgstr "केवल सूची हटाई जाएगी। आपकी GIF फ़ाइलें सुरक्षित रहेंगी।"
+
+#: src/loop2gif/ui/dialogs.py:39
+msgid "Clear"
+msgstr "साफ़ करें"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/welcome_window.py:36
+msgid "Choose a video"
+msgstr "वीडियो चुनें"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/window.py:173
+msgid "Open"
+msgstr "खोलें"
+
+#: src/loop2gif/ui/file_dialogs.py:23
+msgid "Videos"
+msgstr "वीडियो"
+
+#: src/loop2gif/ui/file_dialogs.py:24
+msgid "All files"
+msgstr "सभी फ़ाइलें"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save GIF"
+msgstr "GIF सहेजें"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save"
+msgstr "सहेजें"
+
+#: src/loop2gif/ui/file_dialogs.py:30
+msgid "GIF images"
+msgstr "GIF छवियाँ"
+
+#: src/loop2gif/ui/history_window.py:35
+#: src/loop2gif/ui/preferences_window.py:104 src/loop2gif/ui/window.py:255
+msgid "History"
+msgstr "इतिहास"
+
+#: src/loop2gif/ui/history_window.py:61
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Clear history"
+msgstr "इतिहास साफ़ करें"
+
+#: src/loop2gif/ui/history_window.py:104
+msgid "Convert again with these settings"
+msgstr "इन्हीं सेटिंग्स से दोबारा बदलें"
+
+#: src/loop2gif/ui/history_window.py:110
+msgid "Remove from history"
+msgstr "इतिहास से हटाएँ"
+
+#: src/loop2gif/ui/history_window.py:130
+msgid "No conversions yet"
+msgstr "अभी तक कोई रूपांतरण नहीं"
+
+#: src/loop2gif/ui/history_window.py:131
+msgid "The GIFs you create appear here."
+msgstr "आपके बनाए GIF यहाँ दिखाई देंगे।"
+
+#: src/loop2gif/ui/history_window.py:138
+msgid "Today"
+msgstr "आज"
+
+#: src/loop2gif/ui/history_window.py:140
+msgid "Yesterday"
+msgstr "कल"
+
+#: src/loop2gif/ui/history_window.py:146
+#, python-brace-format
+msgid "{time} · {width} px · {fps} fps · {length} · {size}"
+msgstr "{time} · {width} px · {fps} fps · {length} · {size}"
+
+#: src/loop2gif/ui/history_window.py:155
+msgid "The GIF was moved or deleted"
+msgstr "GIF को स्थानांतरित या हटा दिया गया है"
+
+#: src/loop2gif/ui/preferences_window.py:33 src/loop2gif/ui/window.py:255
+msgid "Preferences"
+msgstr "प्राथमिकताएँ"
+
+#: src/loop2gif/ui/preferences_window.py:49
+msgid "Appearance"
+msgstr "दिखावट"
+
+#: src/loop2gif/ui/preferences_window.py:56
+msgid "Theme"
+msgstr "थीम"
+
+#: src/loop2gif/ui/preferences_window.py:57
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Applies immediately"
+msgstr "तुरंत लागू होता है"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Follow system"
+msgstr "सिस्टम के अनुसार"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Light"
+msgstr "हल्का"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Dark"
+msgstr "गहरा"
+
+#: src/loop2gif/ui/preferences_window.py:69
+msgid "System default"
+msgstr "सिस्टम डिफ़ॉल्ट"
+
+#: src/loop2gif/ui/preferences_window.py:71
+msgid "Language"
+msgstr "भाषा"
+
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Not available during a conversion"
+msgstr "रूपांतरण के दौरान उपलब्ध नहीं"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Save history"
+msgstr "इतिहास सहेजें"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Keep a list of the GIFs you create"
+msgstr "आपके बनाए GIF की सूची रखें"
+
+#: src/loop2gif/ui/preferences_window.py:94
+msgid "Clear…"
+msgstr "साफ़ करें…"
+
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Remove every entry from the list"
+msgstr "सूची की सभी प्रविष्टियाँ हटाएँ"
+
+#: src/loop2gif/ui/settings_form.py:24
+msgid "Drop a file here or choose one"
+msgstr "फ़ाइल यहाँ छोड़ें या कोई चुनें"
+
+#: src/loop2gif/ui/settings_form.py:25
+msgid "Start (seconds, MM:SS or HH:MM:SS)"
+msgstr "प्रारंभ (सेकंड, MM:SS या HH:MM:SS)"
+
+#: src/loop2gif/ui/settings_form.py:31 src/loop2gif/ui/settings_form.py:128
+msgid "Width"
+msgstr "चौड़ाई"
+
+#: src/loop2gif/ui/settings_form.py:32
+msgid "Height"
+msgstr "ऊँचाई"
+
+#: src/loop2gif/ui/settings_form.py:33
+msgid "X offset"
+msgstr "X ऑफ़सेट"
+
+#: src/loop2gif/ui/settings_form.py:34
+msgid "Y offset"
+msgstr "Y ऑफ़सेट"
+
+#: src/loop2gif/ui/settings_form.py:113
+msgid "Video"
+msgstr "वीडियो"
+
+#: src/loop2gif/ui/settings_form.py:114
+msgid "Choose…"
+msgstr "चुनें…"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Duration"
+msgstr "अवधि"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Seconds"
+msgstr "सेकंड"
+
+#: src/loop2gif/ui/settings_form.py:124
+msgid "Clip"
+msgstr "क्लिप"
+
+#: src/loop2gif/ui/settings_form.py:128 src/loop2gif/ui/settings_form.py:147
+msgid "Pixels"
+msgstr "पिक्सेल"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frame rate"
+msgstr "फ़्रेम दर"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frames per second"
+msgstr "फ़्रेम प्रति सेकंड"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Bayer dithering"
+msgstr "Bayer डिथरिंग"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Faster to encode, smaller files"
+msgstr "तेज़ एन्कोडिंग, छोटी फ़ाइलें"
+
+#: src/loop2gif/ui/settings_form.py:136
+msgid "Output"
+msgstr "आउटपुट"
+
+#: src/loop2gif/ui/settings_form.py:141
+msgid "Crop"
+msgstr "क्रॉप"
+
+#: src/loop2gif/ui/settings_form.py:142
+msgid "Cut a region out of the video before resizing"
+msgstr "आकार बदलने से पहले वीडियो का एक हिस्सा काटें"
+
+#: src/loop2gif/ui/welcome_window.py:31
+msgid "Welcome to Loop2GIF"
+msgstr "Loop2GIF में आपका स्वागत है"
+
+#: src/loop2gif/ui/welcome_window.py:32
+msgid "Turn any video, or just a part of it, into a GIF in seconds."
+msgstr "किसी भी वीडियो या उसके सिर्फ़ एक हिस्से को सेकंडों में GIF में बदलें।"
+
+#: src/loop2gif/ui/welcome_window.py:38
+msgid ""
+"Drop a video on the window or press Choose. Its size and length are read "
+"automatically."
+msgstr ""
+"वीडियो को विंडो पर छोड़ें या «चुनें» दबाएँ। इसका आकार और अवधि अपने आप पढ़ ली"
+" जाती है।"
+
+#: src/loop2gif/ui/welcome_window.py:44
+msgid "Set up the clip"
+msgstr "क्लिप सेट करें"
+
+#: src/loop2gif/ui/welcome_window.py:45
+msgid ""
+"Pick the start time, duration, width and frame rate. You can also crop a "
+"region."
+msgstr ""
+"प्रारंभ समय, अवधि, चौड़ाई और फ़्रेम दर चुनें। आप किसी हिस्से को क्रॉप भी कर "
+"सकते हैं।"
+
+#: src/loop2gif/ui/welcome_window.py:49
+msgid "Fast and light"
+msgstr "तेज़ और हल्का"
+
+#: src/loop2gif/ui/welcome_window.py:51
+msgid ""
+"Everything is encoded in one pass at low priority, so your computer stays "
+"responsive. A memory estimate warns you before a heavy job."
+msgstr ""
+"सब कुछ कम प्राथमिकता पर एक ही बार में एन्कोड होता है, इसलिए आपका कंप्यूटर "
+"सुचारू रहता है। भारी काम से पहले मेमोरी का अनुमान आपको चेतावनी देता है।"
+
+#: src/loop2gif/ui/welcome_window.py:57
+msgid "History and languages"
+msgstr "इतिहास और भाषाएँ"
+
+#: src/loop2gif/ui/welcome_window.py:59
+msgid ""
+"Find your past GIFs in History and convert them again with the same "
+"settings. Change the language in Preferences."
+msgstr ""
+"अपने पिछले GIF इतिहास में देखें और उन्हीं सेटिंग्स से दोबारा बदलें। भाषा "
+"प्राथमिकताओं में बदलें।"
+
+#: src/loop2gif/ui/welcome_window.py:71
+msgid "Welcome"
+msgstr "स्वागत है"
+
+#: src/loop2gif/ui/welcome_window.py:81
+msgid "Back"
+msgstr "वापस"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Get Started"
+msgstr "शुरू करें"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Next"
+msgstr "आगे"
+
+#: src/loop2gif/ui/window.py:36
+#, python-brace-format
+msgid "Needs about {size} of memory. Lower the duration, frame rate or width."
+msgstr "लगभग {size} मेमोरी चाहिए। अवधि, फ़्रेम दर या चौड़ाई घटाएँ।"
+
+#: src/loop2gif/ui/window.py:37
+#, python-brace-format
+msgid "Estimated memory: {size}"
+msgstr "अनुमानित मेमोरी: {size}"
+
+#: src/loop2gif/ui/window.py:77
+msgid "Only local files are supported"
+msgstr "केवल स्थानीय फ़ाइलें समर्थित हैं"
+
+#: src/loop2gif/ui/window.py:88
+msgid "The original video was not found"
+msgstr "मूल वीडियो नहीं मिला"
+
+#: src/loop2gif/ui/window.py:124
+msgid "The output cannot replace the input video"
+msgstr "आउटपुट इनपुट वीडियो की जगह नहीं ले सकता"
+
+#: src/loop2gif/ui/window.py:135
+msgid "Could not start FFmpeg"
+msgstr "FFmpeg शुरू नहीं हो सका"
+
+#: src/loop2gif/ui/window.py:161
+msgid "Canceled"
+msgstr "रद्द किया गया"
+
+#: src/loop2gif/ui/window.py:163
+msgid "Could not create the GIF"
+msgstr "GIF नहीं बन सका"
+
+#: src/loop2gif/ui/window.py:169
+msgid "Could not save the GIF"
+msgstr "GIF सहेजा नहीं जा सका"
+
+#: src/loop2gif/ui/window.py:172
+#, python-brace-format
+msgid "GIF saved · {size}"
+msgstr "GIF सहेजा गया · {size}"
+
+#: src/loop2gif/ui/window.py:258
+msgid "Welcome Guide"
+msgstr "स्वागत गाइड"
+
+#: src/loop2gif/ui/window.py:258
+msgid "About Loop2GIF"
+msgstr "Loop2GIF के बारे में"
+
+#: src/loop2gif/ui/window.py:260
+msgid "Quit"
+msgstr "बाहर निकलें"

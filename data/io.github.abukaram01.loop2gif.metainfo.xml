@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.abukaram01.loop2gif</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Loop2GIF</name>
+  <summary>Turn a video clip into a GIF</summary>
+  <developer id="io.github.abukaram01">
+    <name>AbuKaram01</name>
+  </developer>
+  <description>
+    <p>Loop2GIF converts a video, or a part of it, into a GIF using FFmpeg.</p>
+    <p>It encodes in a single pass at low priority, so the conversion is fast and the computer stays responsive.</p>
+    <ul>
+      <li>Choose the start time, duration, width and frame rate</li>
+      <li>Optional crop and Bayer dithering</li>
+      <li>Progress, cancel and a memory estimate before encoding</li>
+      <li>History of created GIFs, with one click to convert again using the same settings</li>
+      <li>20 languages, including right-to-left Arabic, Persian and Hebrew, switchable in Preferences</li>
+      <li>Light, dark or system theme</li>
+      <li>Welcome guide on first run, available any time from the menu</li>
+      <li>Drag and drop a video onto the window</li>
+    </ul>
+  </description>
+  <translation type="gettext">loop2gif</translation>
+  <launchable type="desktop-id">io.github.abukaram01.loop2gif.desktop</launchable>
+  <url type="homepage">https://github.com/abukaram01/loop2gif</url>
+  <url type="bugtracker">https://github.com/abukaram01/loop2gif/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source" width="520" height="780">https://raw.githubusercontent.com/abukaram01/loop2gif/main/screenshots/main.png</image>
+      <caption>Main window</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="520" height="640">https://raw.githubusercontent.com/abukaram01/loop2gif/main/screenshots/history.png</image>
+      <caption>History of created GIFs</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="460" height="540">https://raw.githubusercontent.com/abukaram01/loop2gif/main/screenshots/welcome.png</image>
+      <caption>Welcome guide</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="640" height="576">https://raw.githubusercontent.com/abukaram01/loop2gif/main/screenshots/preferences.png</image>
+      <caption>Preferences with the language selector</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="520" height="780">https://raw.githubusercontent.com/abukaram01/loop2gif/main/screenshots/main_dark.png</image>
+      <caption>Dark theme</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="520" height="780">https://raw.githubusercontent.com/abukaram01/loop2gif/main/screenshots/main_ar.png</image>
+      <caption>Arabic interface, right to left</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#c4a7e7</color>
+    <color type="primary" scheme_preference="dark">#613583</color>
+  </branding>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-30">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

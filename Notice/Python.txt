@@ -1,0 +1,7 @@
+Python
+
+License:   PSF-2.0
+Website:   https://docs.python.org/3/license.html
+Use:       Language runtime
+
+Provided by the system or by the Flatpak runtime. Not redistributed by Loop2GIF.

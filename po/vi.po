@@ -1,0 +1,436 @@
+# Vietnamese translation of Loop2GIF.
+# Copyright (C) 2026 AbuKaram01
+# This file is distributed under the same license as the loop2gif package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: loop2gif 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/abukaram01/loop2gif/issues\n"
+"POT-Creation-Date: 2026-12-30 19:25+0000\n"
+"PO-Revision-Date: 2026-12-30 18:00+0000\n"
+"Last-Translator: AbuKaram01 <abukaram01@proton.me>\n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/loop2gif/app_info.py:13
+msgid "Turn a video clip into a GIF, fast."
+msgstr "Chuyển đoạn video thành GIF thật nhanh."
+
+#: src/loop2gif/core/timecode.py:50
+msgid "Use seconds, MM:SS or HH:MM:SS"
+msgstr "Dùng giây, MM:SS hoặc HH:MM:SS"
+
+#: src/loop2gif/core/timecode.py:55
+msgid "Minutes and seconds must be below 60"
+msgstr "Phút và giây phải nhỏ hơn 60"
+
+#: src/loop2gif/core/validation.py:21
+#, python-brace-format
+msgid "Duration must be between {minimum} and {maximum} seconds"
+msgstr "Thời lượng phải từ {minimum} đến {maximum} giây"
+
+#: src/loop2gif/core/validation.py:26
+#, python-brace-format
+msgid "Width must be between {minimum} and {maximum} pixels"
+msgstr "Chiều rộng phải từ {minimum} đến {maximum} pixel"
+
+#: src/loop2gif/core/validation.py:29
+#, python-brace-format
+msgid "Frame rate must be between {minimum} and {maximum} frames per second"
+msgstr "Tốc độ khung hình phải từ {minimum} đến {maximum} khung hình/giây"
+
+#: src/loop2gif/core/validation.py:40
+msgid "The video file was not found"
+msgstr "Không tìm thấy tệp video"
+
+#: src/loop2gif/core/validation.py:50
+msgid "Start time cannot be negative"
+msgstr "Thời điểm bắt đầu không được âm"
+
+#: src/loop2gif/core/validation.py:52
+msgid "The start time is past the end of the video"
+msgstr "Thời điểm bắt đầu vượt quá phần cuối video"
+
+#: src/loop2gif/core/validation.py:57
+msgid "Crop width and height must be greater than zero"
+msgstr "Chiều rộng và chiều cao vùng cắt phải lớn hơn 0"
+
+#: src/loop2gif/core/validation.py:60
+#, python-brace-format
+msgid "The crop area is outside the video ({width}×{height})"
+msgstr "Vùng cắt nằm ngoài video ({width}×{height})"
+
+#: src/loop2gif/services/conversion.py:25
+msgid "FFmpeg was not found. Install it and make sure it is on PATH."
+msgstr "Không tìm thấy FFmpeg. Hãy cài đặt và đảm bảo nó có trong PATH."
+
+#: src/loop2gif/services/conversion.py:26
+msgid "FFmpeg failed."
+msgstr "FFmpeg đã thất bại."
+
+#: src/loop2gif/ui/action_bar.py:20
+msgid "Analyzing colors…"
+msgstr "Đang phân tích màu…"
+
+#: src/loop2gif/ui/action_bar.py:37
+msgid "Create GIF"
+msgstr "Tạo GIF"
+
+#: src/loop2gif/ui/action_bar.py:70
+#, python-brace-format
+msgid "Encoding… {percent}"
+msgstr "Đang mã hóa… {percent}"
+
+#: src/loop2gif/ui/action_bar.py:82 src/loop2gif/ui/dialogs.py:38
+#: src/loop2gif/ui/file_dialogs.py:41
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/loop2gif/ui/dialogs.py:28
+msgid "Close"
+msgstr "Đóng"
+
+#: src/loop2gif/ui/dialogs.py:35
+msgid "Clear history?"
+msgstr "Xóa lịch sử?"
+
+#: src/loop2gif/ui/dialogs.py:36
+msgid "Only the list is removed. Your GIF files are kept."
+msgstr "Chỉ danh sách bị xóa. Các tệp GIF của bạn vẫn được giữ lại."
+
+#: src/loop2gif/ui/dialogs.py:39
+msgid "Clear"
+msgstr "Xóa"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/welcome_window.py:36
+msgid "Choose a video"
+msgstr "Chọn video"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/window.py:173
+msgid "Open"
+msgstr "Mở"
+
+#: src/loop2gif/ui/file_dialogs.py:23
+msgid "Videos"
+msgstr "Video"
+
+#: src/loop2gif/ui/file_dialogs.py:24
+msgid "All files"
+msgstr "Tất cả tệp"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save GIF"
+msgstr "Lưu GIF"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save"
+msgstr "Lưu"
+
+#: src/loop2gif/ui/file_dialogs.py:30
+msgid "GIF images"
+msgstr "Ảnh GIF"
+
+#: src/loop2gif/ui/history_window.py:35
+#: src/loop2gif/ui/preferences_window.py:104 src/loop2gif/ui/window.py:255
+msgid "History"
+msgstr "Lịch sử"
+
+#: src/loop2gif/ui/history_window.py:61
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Clear history"
+msgstr "Xóa lịch sử"
+
+#: src/loop2gif/ui/history_window.py:104
+msgid "Convert again with these settings"
+msgstr "Chuyển đổi lại với các cài đặt này"
+
+#: src/loop2gif/ui/history_window.py:110
+msgid "Remove from history"
+msgstr "Xóa khỏi lịch sử"
+
+#: src/loop2gif/ui/history_window.py:130
+msgid "No conversions yet"
+msgstr "Chưa có chuyển đổi nào"
+
+#: src/loop2gif/ui/history_window.py:131
+msgid "The GIFs you create appear here."
+msgstr "Các GIF bạn tạo sẽ xuất hiện ở đây."
+
+#: src/loop2gif/ui/history_window.py:138
+msgid "Today"
+msgstr "Hôm nay"
+
+#: src/loop2gif/ui/history_window.py:140
+msgid "Yesterday"
+msgstr "Hôm qua"
+
+#: src/loop2gif/ui/history_window.py:146
+#, python-brace-format
+msgid "{time} · {width} px · {fps} fps · {length} · {size}"
+msgstr "{time} · {width} px · {fps} fps · {length} · {size}"
+
+#: src/loop2gif/ui/history_window.py:155
+msgid "The GIF was moved or deleted"
+msgstr "GIF đã bị di chuyển hoặc xóa"
+
+#: src/loop2gif/ui/preferences_window.py:33 src/loop2gif/ui/window.py:255
+msgid "Preferences"
+msgstr "Tùy chọn"
+
+#: src/loop2gif/ui/preferences_window.py:49
+msgid "Appearance"
+msgstr "Giao diện"
+
+#: src/loop2gif/ui/preferences_window.py:56
+msgid "Theme"
+msgstr "Chủ đề"
+
+#: src/loop2gif/ui/preferences_window.py:57
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Applies immediately"
+msgstr "Áp dụng ngay"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Follow system"
+msgstr "Theo hệ thống"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Light"
+msgstr "Sáng"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Dark"
+msgstr "Tối"
+
+#: src/loop2gif/ui/preferences_window.py:69
+msgid "System default"
+msgstr "Mặc định của hệ thống"
+
+#: src/loop2gif/ui/preferences_window.py:71
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Not available during a conversion"
+msgstr "Không khả dụng khi đang chuyển đổi"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Save history"
+msgstr "Lưu lịch sử"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Keep a list of the GIFs you create"
+msgstr "Lưu danh sách các GIF bạn đã tạo"
+
+#: src/loop2gif/ui/preferences_window.py:94
+msgid "Clear…"
+msgstr "Xóa…"
+
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Remove every entry from the list"
+msgstr "Xóa mọi mục khỏi danh sách"
+
+#: src/loop2gif/ui/settings_form.py:24
+msgid "Drop a file here or choose one"
+msgstr "Thả tệp vào đây hoặc chọn một tệp"
+
+#: src/loop2gif/ui/settings_form.py:25
+msgid "Start (seconds, MM:SS or HH:MM:SS)"
+msgstr "Bắt đầu (giây, MM:SS hoặc HH:MM:SS)"
+
+#: src/loop2gif/ui/settings_form.py:31 src/loop2gif/ui/settings_form.py:128
+msgid "Width"
+msgstr "Chiều rộng"
+
+#: src/loop2gif/ui/settings_form.py:32
+msgid "Height"
+msgstr "Chiều cao"
+
+#: src/loop2gif/ui/settings_form.py:33
+msgid "X offset"
+msgstr "Độ lệch X"
+
+#: src/loop2gif/ui/settings_form.py:34
+msgid "Y offset"
+msgstr "Độ lệch Y"
+
+#: src/loop2gif/ui/settings_form.py:113
+msgid "Video"
+msgstr "Video"
+
+#: src/loop2gif/ui/settings_form.py:114
+msgid "Choose…"
+msgstr "Chọn…"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Duration"
+msgstr "Thời lượng"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Seconds"
+msgstr "Giây"
+
+#: src/loop2gif/ui/settings_form.py:124
+msgid "Clip"
+msgstr "Đoạn video"
+
+#: src/loop2gif/ui/settings_form.py:128 src/loop2gif/ui/settings_form.py:147
+msgid "Pixels"
+msgstr "Pixel"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frame rate"
+msgstr "Tốc độ khung hình"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frames per second"
+msgstr "Khung hình mỗi giây"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Bayer dithering"
+msgstr "Dithering Bayer"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Faster to encode, smaller files"
+msgstr "Mã hóa nhanh hơn, tệp nhỏ hơn"
+
+#: src/loop2gif/ui/settings_form.py:136
+msgid "Output"
+msgstr "Đầu ra"
+
+#: src/loop2gif/ui/settings_form.py:141
+msgid "Crop"
+msgstr "Cắt"
+
+#: src/loop2gif/ui/settings_form.py:142
+msgid "Cut a region out of the video before resizing"
+msgstr "Cắt một vùng của video trước khi đổi kích thước"
+
+#: src/loop2gif/ui/welcome_window.py:31
+msgid "Welcome to Loop2GIF"
+msgstr "Chào mừng đến với Loop2GIF"
+
+#: src/loop2gif/ui/welcome_window.py:32
+msgid "Turn any video, or just a part of it, into a GIF in seconds."
+msgstr ""
+"Biến bất kỳ video nào, hoặc chỉ một phần của nó, thành GIF trong vài giây."
+
+#: src/loop2gif/ui/welcome_window.py:38
+msgid ""
+"Drop a video on the window or press Choose. Its size and length are read "
+"automatically."
+msgstr ""
+"Thả video vào cửa sổ hoặc nhấn Chọn. Kích thước và độ dài được đọc tự động."
+
+#: src/loop2gif/ui/welcome_window.py:44
+msgid "Set up the clip"
+msgstr "Thiết lập đoạn video"
+
+#: src/loop2gif/ui/welcome_window.py:45
+msgid ""
+"Pick the start time, duration, width and frame rate. You can also crop a "
+"region."
+msgstr ""
+"Chọn thời điểm bắt đầu, thời lượng, chiều rộng và tốc độ khung hình. Bạn "
+"cũng có thể cắt một vùng."
+
+#: src/loop2gif/ui/welcome_window.py:49
+msgid "Fast and light"
+msgstr "Nhanh và nhẹ"
+
+#: src/loop2gif/ui/welcome_window.py:51
+msgid ""
+"Everything is encoded in one pass at low priority, so your computer stays "
+"responsive. A memory estimate warns you before a heavy job."
+msgstr ""
+"Mọi thứ được mã hóa trong một lượt với mức ưu tiên thấp, nên máy tính vẫn "
+"mượt. Ước tính bộ nhớ sẽ cảnh báo bạn trước một tác vụ nặng."
+
+#: src/loop2gif/ui/welcome_window.py:57
+msgid "History and languages"
+msgstr "Lịch sử và ngôn ngữ"
+
+#: src/loop2gif/ui/welcome_window.py:59
+msgid ""
+"Find your past GIFs in History and convert them again with the same "
+"settings. Change the language in Preferences."
+msgstr ""
+"Tìm các GIF trước đây trong Lịch sử và chuyển đổi lại với cùng cài đặt. Đổi "
+"ngôn ngữ trong Tùy chọn."
+
+#: src/loop2gif/ui/welcome_window.py:71
+msgid "Welcome"
+msgstr "Chào mừng"
+
+#: src/loop2gif/ui/welcome_window.py:81
+msgid "Back"
+msgstr "Quay lại"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Get Started"
+msgstr "Bắt đầu"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Next"
+msgstr "Tiếp theo"
+
+#: src/loop2gif/ui/window.py:36
+#, python-brace-format
+msgid "Needs about {size} of memory. Lower the duration, frame rate or width."
+msgstr ""
+"Cần khoảng {size} bộ nhớ. Hãy giảm thời lượng, tốc độ khung hình hoặc chiều "
+"rộng."
+
+#: src/loop2gif/ui/window.py:37
+#, python-brace-format
+msgid "Estimated memory: {size}"
+msgstr "Bộ nhớ ước tính: {size}"
+
+#: src/loop2gif/ui/window.py:77
+msgid "Only local files are supported"
+msgstr "Chỉ hỗ trợ tệp cục bộ"
+
+#: src/loop2gif/ui/window.py:88
+msgid "The original video was not found"
+msgstr "Không tìm thấy video gốc"
+
+#: src/loop2gif/ui/window.py:124
+msgid "The output cannot replace the input video"
+msgstr "Đầu ra không thể thay thế video đầu vào"
+
+#: src/loop2gif/ui/window.py:135
+msgid "Could not start FFmpeg"
+msgstr "Không thể khởi động FFmpeg"
+
+#: src/loop2gif/ui/window.py:161
+msgid "Canceled"
+msgstr "Đã hủy"
+
+#: src/loop2gif/ui/window.py:163
+msgid "Could not create the GIF"
+msgstr "Không thể tạo GIF"
+
+#: src/loop2gif/ui/window.py:169
+msgid "Could not save the GIF"
+msgstr "Không thể lưu GIF"
+
+#: src/loop2gif/ui/window.py:172
+#, python-brace-format
+msgid "GIF saved · {size}"
+msgstr "Đã lưu GIF · {size}"
+
+#: src/loop2gif/ui/window.py:258
+msgid "Welcome Guide"
+msgstr "Hướng dẫn chào mừng"
+
+#: src/loop2gif/ui/window.py:258
+msgid "About Loop2GIF"
+msgstr "Giới thiệu Loop2GIF"
+
+#: src/loop2gif/ui/window.py:260
+msgid "Quit"
+msgstr "Thoát"

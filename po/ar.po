@@ -1,0 +1,432 @@
+# Arabic translation of Loop2GIF.
+# Copyright (C) 2026 AbuKaram01
+# This file is distributed under the same license as the loop2gif package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: loop2gif 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/abukaram01/loop2gif/issues\n"
+"POT-Creation-Date: 2026-12-30 19:25+0000\n"
+"PO-Revision-Date: 2026-12-30 18:00+0000\n"
+"Last-Translator: AbuKaram01 <abukaram01@proton.me>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#: src/loop2gif/app_info.py:13
+msgid "Turn a video clip into a GIF, fast."
+msgstr "حوّل مقطع فيديو إلى GIF بسرعة."
+
+#: src/loop2gif/core/timecode.py:50
+msgid "Use seconds, MM:SS or HH:MM:SS"
+msgstr "استخدم الثواني أو MM:SS أو HH:MM:SS"
+
+#: src/loop2gif/core/timecode.py:55
+msgid "Minutes and seconds must be below 60"
+msgstr "يجب أن تكون الدقائق والثواني أقل من 60"
+
+#: src/loop2gif/core/validation.py:21
+#, python-brace-format
+msgid "Duration must be between {minimum} and {maximum} seconds"
+msgstr "يجب أن تكون المدة بين {minimum} و{maximum} ثانية"
+
+#: src/loop2gif/core/validation.py:26
+#, python-brace-format
+msgid "Width must be between {minimum} and {maximum} pixels"
+msgstr "يجب أن يكون العرض بين {minimum} و{maximum} بكسل"
+
+#: src/loop2gif/core/validation.py:29
+#, python-brace-format
+msgid "Frame rate must be between {minimum} and {maximum} frames per second"
+msgstr "يجب أن يكون معدل الإطارات بين {minimum} و{maximum} إطارًا في الثانية"
+
+#: src/loop2gif/core/validation.py:40
+msgid "The video file was not found"
+msgstr "لم يتم العثور على ملف الفيديو"
+
+#: src/loop2gif/core/validation.py:50
+msgid "Start time cannot be negative"
+msgstr "لا يمكن أن يكون وقت البدء سالبًا"
+
+#: src/loop2gif/core/validation.py:52
+msgid "The start time is past the end of the video"
+msgstr "وقت البدء يتجاوز نهاية الفيديو"
+
+#: src/loop2gif/core/validation.py:57
+msgid "Crop width and height must be greater than zero"
+msgstr "يجب أن يكون عرض الاقتصاص وارتفاعه أكبر من صفر"
+
+#: src/loop2gif/core/validation.py:60
+#, python-brace-format
+msgid "The crop area is outside the video ({width}×{height})"
+msgstr "منطقة الاقتصاص خارج الفيديو ({width}×{height})"
+
+#: src/loop2gif/services/conversion.py:25
+msgid "FFmpeg was not found. Install it and make sure it is on PATH."
+msgstr "لم يتم العثور على FFmpeg. ثبّته وتأكد من وجوده في PATH."
+
+#: src/loop2gif/services/conversion.py:26
+msgid "FFmpeg failed."
+msgstr "فشل FFmpeg."
+
+#: src/loop2gif/ui/action_bar.py:20
+msgid "Analyzing colors…"
+msgstr "جارٍ تحليل الألوان…"
+
+#: src/loop2gif/ui/action_bar.py:37
+msgid "Create GIF"
+msgstr "إنشاء GIF"
+
+#: src/loop2gif/ui/action_bar.py:70
+#, python-brace-format
+msgid "Encoding… {percent}"
+msgstr "جارٍ الترميز… {percent}"
+
+#: src/loop2gif/ui/action_bar.py:82 src/loop2gif/ui/dialogs.py:38
+#: src/loop2gif/ui/file_dialogs.py:41
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: src/loop2gif/ui/dialogs.py:28
+msgid "Close"
+msgstr "إغلاق"
+
+#: src/loop2gif/ui/dialogs.py:35
+msgid "Clear history?"
+msgstr "مسح السجل؟"
+
+#: src/loop2gif/ui/dialogs.py:36
+msgid "Only the list is removed. Your GIF files are kept."
+msgstr "تُحذف القائمة فقط. تبقى ملفات GIF كما هي."
+
+#: src/loop2gif/ui/dialogs.py:39
+msgid "Clear"
+msgstr "مسح"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/welcome_window.py:36
+msgid "Choose a video"
+msgstr "اختر فيديو"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/window.py:173
+msgid "Open"
+msgstr "فتح"
+
+#: src/loop2gif/ui/file_dialogs.py:23
+msgid "Videos"
+msgstr "فيديوهات"
+
+#: src/loop2gif/ui/file_dialogs.py:24
+msgid "All files"
+msgstr "كل الملفات"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save GIF"
+msgstr "حفظ GIF"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save"
+msgstr "حفظ"
+
+#: src/loop2gif/ui/file_dialogs.py:30
+msgid "GIF images"
+msgstr "صور GIF"
+
+#: src/loop2gif/ui/history_window.py:35
+#: src/loop2gif/ui/preferences_window.py:104 src/loop2gif/ui/window.py:255
+msgid "History"
+msgstr "السجل"
+
+#: src/loop2gif/ui/history_window.py:61
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Clear history"
+msgstr "مسح السجل"
+
+#: src/loop2gif/ui/history_window.py:104
+msgid "Convert again with these settings"
+msgstr "التحويل مجددًا بنفس الإعدادات"
+
+#: src/loop2gif/ui/history_window.py:110
+msgid "Remove from history"
+msgstr "إزالة من السجل"
+
+#: src/loop2gif/ui/history_window.py:130
+msgid "No conversions yet"
+msgstr "لا توجد تحويلات بعد"
+
+#: src/loop2gif/ui/history_window.py:131
+msgid "The GIFs you create appear here."
+msgstr "تظهر هنا ملفات GIF التي تنشئها."
+
+#: src/loop2gif/ui/history_window.py:138
+msgid "Today"
+msgstr "اليوم"
+
+#: src/loop2gif/ui/history_window.py:140
+msgid "Yesterday"
+msgstr "أمس"
+
+#: src/loop2gif/ui/history_window.py:146
+#, python-brace-format
+msgid "{time} · {width} px · {fps} fps · {length} · {size}"
+msgstr "{time} · {width} px · {fps} fps · {length} · {size}"
+
+#: src/loop2gif/ui/history_window.py:155
+msgid "The GIF was moved or deleted"
+msgstr "تم نقل ملف GIF أو حذفه"
+
+#: src/loop2gif/ui/preferences_window.py:33 src/loop2gif/ui/window.py:255
+msgid "Preferences"
+msgstr "التفضيلات"
+
+#: src/loop2gif/ui/preferences_window.py:49
+msgid "Appearance"
+msgstr "المظهر"
+
+#: src/loop2gif/ui/preferences_window.py:56
+msgid "Theme"
+msgstr "السمة"
+
+#: src/loop2gif/ui/preferences_window.py:57
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Applies immediately"
+msgstr "يُطبَّق فورًا"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Follow system"
+msgstr "اتباع النظام"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Light"
+msgstr "فاتح"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Dark"
+msgstr "داكن"
+
+#: src/loop2gif/ui/preferences_window.py:69
+msgid "System default"
+msgstr "افتراضي النظام"
+
+#: src/loop2gif/ui/preferences_window.py:71
+msgid "Language"
+msgstr "اللغة"
+
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Not available during a conversion"
+msgstr "غير متاح أثناء التحويل"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Save history"
+msgstr "حفظ السجل"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Keep a list of the GIFs you create"
+msgstr "احتفظ بقائمة بملفات GIF التي تنشئها"
+
+#: src/loop2gif/ui/preferences_window.py:94
+msgid "Clear…"
+msgstr "مسح…"
+
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Remove every entry from the list"
+msgstr "إزالة كل العناصر من القائمة"
+
+#: src/loop2gif/ui/settings_form.py:24
+msgid "Drop a file here or choose one"
+msgstr "أسقط ملفًا هنا أو اختر واحدًا"
+
+#: src/loop2gif/ui/settings_form.py:25
+msgid "Start (seconds, MM:SS or HH:MM:SS)"
+msgstr "البداية (ثوانٍ أو MM:SS أو HH:MM:SS)"
+
+#: src/loop2gif/ui/settings_form.py:31 src/loop2gif/ui/settings_form.py:128
+msgid "Width"
+msgstr "العرض"
+
+#: src/loop2gif/ui/settings_form.py:32
+msgid "Height"
+msgstr "الارتفاع"
+
+#: src/loop2gif/ui/settings_form.py:33
+msgid "X offset"
+msgstr "الإزاحة X"
+
+#: src/loop2gif/ui/settings_form.py:34
+msgid "Y offset"
+msgstr "الإزاحة Y"
+
+#: src/loop2gif/ui/settings_form.py:113
+msgid "Video"
+msgstr "الفيديو"
+
+#: src/loop2gif/ui/settings_form.py:114
+msgid "Choose…"
+msgstr "اختيار…"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Duration"
+msgstr "المدة"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Seconds"
+msgstr "ثوانٍ"
+
+#: src/loop2gif/ui/settings_form.py:124
+msgid "Clip"
+msgstr "المقطع"
+
+#: src/loop2gif/ui/settings_form.py:128 src/loop2gif/ui/settings_form.py:147
+msgid "Pixels"
+msgstr "بكسل"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frame rate"
+msgstr "معدل الإطارات"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frames per second"
+msgstr "إطارات في الثانية"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Bayer dithering"
+msgstr "تنقيط Bayer"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Faster to encode, smaller files"
+msgstr "ترميز أسرع وملفات أصغر"
+
+#: src/loop2gif/ui/settings_form.py:136
+msgid "Output"
+msgstr "المخرجات"
+
+#: src/loop2gif/ui/settings_form.py:141
+msgid "Crop"
+msgstr "اقتصاص"
+
+#: src/loop2gif/ui/settings_form.py:142
+msgid "Cut a region out of the video before resizing"
+msgstr "اقتطع منطقة من الفيديو قبل تغيير الحجم"
+
+#: src/loop2gif/ui/welcome_window.py:31
+msgid "Welcome to Loop2GIF"
+msgstr "مرحبًا بك في Loop2GIF"
+
+#: src/loop2gif/ui/welcome_window.py:32
+msgid "Turn any video, or just a part of it, into a GIF in seconds."
+msgstr "حوّل أي فيديو، أو جزءًا منه فقط، إلى GIF في ثوانٍ."
+
+#: src/loop2gif/ui/welcome_window.py:38
+msgid ""
+"Drop a video on the window or press Choose. Its size and length are read "
+"automatically."
+msgstr "أسقط فيديو على النافذة أو اضغط «اختيار». يُقرأ حجمه ومدته تلقائيًا."
+
+#: src/loop2gif/ui/welcome_window.py:44
+msgid "Set up the clip"
+msgstr "اضبط المقطع"
+
+#: src/loop2gif/ui/welcome_window.py:45
+msgid ""
+"Pick the start time, duration, width and frame rate. You can also crop a "
+"region."
+msgstr ""
+"اختر وقت البدء والمدة والعرض ومعدل الإطارات. ويمكنك أيضًا اقتصاص منطقة."
+
+#: src/loop2gif/ui/welcome_window.py:49
+msgid "Fast and light"
+msgstr "سريع وخفيف"
+
+#: src/loop2gif/ui/welcome_window.py:51
+msgid ""
+"Everything is encoded in one pass at low priority, so your computer stays "
+"responsive. A memory estimate warns you before a heavy job."
+msgstr ""
+"يتم الترميز كله في تمريرة واحدة وبأولوية منخفضة، فيبقى جهازك مستجيبًا. "
+"ويحذّرك تقدير الذاكرة قبل أي مهمة ثقيلة."
+
+#: src/loop2gif/ui/welcome_window.py:57
+msgid "History and languages"
+msgstr "السجل واللغات"
+
+#: src/loop2gif/ui/welcome_window.py:59
+msgid ""
+"Find your past GIFs in History and convert them again with the same "
+"settings. Change the language in Preferences."
+msgstr ""
+"ستجد ملفات GIF السابقة في «السجل» ويمكنك تحويلها مجددًا بنفس الإعدادات. "
+"وغيّر اللغة من «التفضيلات»."
+
+#: src/loop2gif/ui/welcome_window.py:71
+msgid "Welcome"
+msgstr "مرحبًا"
+
+#: src/loop2gif/ui/welcome_window.py:81
+msgid "Back"
+msgstr "رجوع"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Get Started"
+msgstr "ابدأ الآن"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Next"
+msgstr "التالي"
+
+#: src/loop2gif/ui/window.py:36
+#, python-brace-format
+msgid "Needs about {size} of memory. Lower the duration, frame rate or width."
+msgstr ""
+"تحتاج إلى نحو {size} من الذاكرة. قلّل المدة أو معدل الإطارات أو العرض."
+
+#: src/loop2gif/ui/window.py:37
+#, python-brace-format
+msgid "Estimated memory: {size}"
+msgstr "الذاكرة المقدّرة: {size}"
+
+#: src/loop2gif/ui/window.py:77
+msgid "Only local files are supported"
+msgstr "الملفات المحلية فقط مدعومة"
+
+#: src/loop2gif/ui/window.py:88
+msgid "The original video was not found"
+msgstr "لم يتم العثور على الفيديو الأصلي"
+
+#: src/loop2gif/ui/window.py:124
+msgid "The output cannot replace the input video"
+msgstr "لا يمكن أن يحل الملف الناتج محل الفيديو الأصلي"
+
+#: src/loop2gif/ui/window.py:135
+msgid "Could not start FFmpeg"
+msgstr "تعذّر تشغيل FFmpeg"
+
+#: src/loop2gif/ui/window.py:161
+msgid "Canceled"
+msgstr "تم الإلغاء"
+
+#: src/loop2gif/ui/window.py:163
+msgid "Could not create the GIF"
+msgstr "تعذّر إنشاء GIF"
+
+#: src/loop2gif/ui/window.py:169
+msgid "Could not save the GIF"
+msgstr "تعذّر حفظ GIF"
+
+#: src/loop2gif/ui/window.py:172
+#, python-brace-format
+msgid "GIF saved · {size}"
+msgstr "تم حفظ GIF · {size}"
+
+#: src/loop2gif/ui/window.py:258
+msgid "Welcome Guide"
+msgstr "دليل الترحيب"
+
+#: src/loop2gif/ui/window.py:258
+msgid "About Loop2GIF"
+msgstr "حول Loop2GIF"
+
+#: src/loop2gif/ui/window.py:260
+msgid "Quit"
+msgstr "إنهاء"

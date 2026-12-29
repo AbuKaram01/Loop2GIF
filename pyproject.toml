@@ -1,0 +1,25 @@
+# Tool settings only. The app is built with Meson.
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "C90", "PLR"]
+# N812: "N_" is the standard gettext marker.
+ignore = ["N812"]
+
+[tool.ruff.lint.per-file-ignores]
+# GObject versions must be pinned before the first gi.repository import.
+"src/loop2gif/main.py" = ["E402"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 8
+
+[tool.ruff.lint.pylint]
+max-args = 6
+
+[tool.mypy]
+mypy_path = "src"
+strict = true

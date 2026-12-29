@@ -1,0 +1,428 @@
+# Korean translation of Loop2GIF.
+# Copyright (C) 2026 AbuKaram01
+# This file is distributed under the same license as the loop2gif package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: loop2gif 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/abukaram01/loop2gif/issues\n"
+"POT-Creation-Date: 2026-12-30 19:25+0000\n"
+"PO-Revision-Date: 2026-12-30 18:00+0000\n"
+"Last-Translator: AbuKaram01 <abukaram01@proton.me>\n"
+"Language-Team: Korean\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/loop2gif/app_info.py:13
+msgid "Turn a video clip into a GIF, fast."
+msgstr "동영상 클립을 빠르게 GIF로 변환하세요."
+
+#: src/loop2gif/core/timecode.py:50
+msgid "Use seconds, MM:SS or HH:MM:SS"
+msgstr "초, MM:SS 또는 HH:MM:SS 형식으로 입력하세요"
+
+#: src/loop2gif/core/timecode.py:55
+msgid "Minutes and seconds must be below 60"
+msgstr "분과 초는 60 미만이어야 합니다"
+
+#: src/loop2gif/core/validation.py:21
+#, python-brace-format
+msgid "Duration must be between {minimum} and {maximum} seconds"
+msgstr "길이는 {minimum}초에서 {maximum}초 사이여야 합니다"
+
+#: src/loop2gif/core/validation.py:26
+#, python-brace-format
+msgid "Width must be between {minimum} and {maximum} pixels"
+msgstr "너비는 {minimum}픽셀에서 {maximum}픽셀 사이여야 합니다"
+
+#: src/loop2gif/core/validation.py:29
+#, python-brace-format
+msgid "Frame rate must be between {minimum} and {maximum} frames per second"
+msgstr "프레임 속도는 초당 {minimum}~{maximum} 프레임이어야 합니다"
+
+#: src/loop2gif/core/validation.py:40
+msgid "The video file was not found"
+msgstr "동영상 파일을 찾을 수 없습니다"
+
+#: src/loop2gif/core/validation.py:50
+msgid "Start time cannot be negative"
+msgstr "시작 시간은 음수일 수 없습니다"
+
+#: src/loop2gif/core/validation.py:52
+msgid "The start time is past the end of the video"
+msgstr "시작 시간이 동영상 끝을 넘었습니다"
+
+#: src/loop2gif/core/validation.py:57
+msgid "Crop width and height must be greater than zero"
+msgstr "자르기 너비와 높이는 0보다 커야 합니다"
+
+#: src/loop2gif/core/validation.py:60
+#, python-brace-format
+msgid "The crop area is outside the video ({width}×{height})"
+msgstr "자르기 영역이 동영상 밖에 있습니다 ({width}×{height})"
+
+#: src/loop2gif/services/conversion.py:25
+msgid "FFmpeg was not found. Install it and make sure it is on PATH."
+msgstr "FFmpeg를 찾을 수 없습니다. 설치한 뒤 PATH에 있는지 확인하세요."
+
+#: src/loop2gif/services/conversion.py:26
+msgid "FFmpeg failed."
+msgstr "FFmpeg 실행에 실패했습니다."
+
+#: src/loop2gif/ui/action_bar.py:20
+msgid "Analyzing colors…"
+msgstr "색상 분석 중…"
+
+#: src/loop2gif/ui/action_bar.py:37
+msgid "Create GIF"
+msgstr "GIF 만들기"
+
+#: src/loop2gif/ui/action_bar.py:70
+#, python-brace-format
+msgid "Encoding… {percent}"
+msgstr "인코딩 중… {percent}"
+
+#: src/loop2gif/ui/action_bar.py:82 src/loop2gif/ui/dialogs.py:38
+#: src/loop2gif/ui/file_dialogs.py:41
+msgid "Cancel"
+msgstr "취소"
+
+#: src/loop2gif/ui/dialogs.py:28
+msgid "Close"
+msgstr "닫기"
+
+#: src/loop2gif/ui/dialogs.py:35
+msgid "Clear history?"
+msgstr "기록을 지울까요?"
+
+#: src/loop2gif/ui/dialogs.py:36
+msgid "Only the list is removed. Your GIF files are kept."
+msgstr "목록만 삭제됩니다. GIF 파일은 그대로 유지됩니다."
+
+#: src/loop2gif/ui/dialogs.py:39
+msgid "Clear"
+msgstr "지우기"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/welcome_window.py:36
+msgid "Choose a video"
+msgstr "동영상 선택"
+
+#: src/loop2gif/ui/file_dialogs.py:22 src/loop2gif/ui/window.py:173
+msgid "Open"
+msgstr "열기"
+
+#: src/loop2gif/ui/file_dialogs.py:23
+msgid "Videos"
+msgstr "동영상"
+
+#: src/loop2gif/ui/file_dialogs.py:24
+msgid "All files"
+msgstr "모든 파일"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save GIF"
+msgstr "GIF 저장"
+
+#: src/loop2gif/ui/file_dialogs.py:28
+msgid "Save"
+msgstr "저장"
+
+#: src/loop2gif/ui/file_dialogs.py:30
+msgid "GIF images"
+msgstr "GIF 이미지"
+
+#: src/loop2gif/ui/history_window.py:35
+#: src/loop2gif/ui/preferences_window.py:104 src/loop2gif/ui/window.py:255
+msgid "History"
+msgstr "기록"
+
+#: src/loop2gif/ui/history_window.py:61
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Clear history"
+msgstr "기록 지우기"
+
+#: src/loop2gif/ui/history_window.py:104
+msgid "Convert again with these settings"
+msgstr "같은 설정으로 다시 변환"
+
+#: src/loop2gif/ui/history_window.py:110
+msgid "Remove from history"
+msgstr "기록에서 제거"
+
+#: src/loop2gif/ui/history_window.py:130
+msgid "No conversions yet"
+msgstr "아직 변환 기록이 없습니다"
+
+#: src/loop2gif/ui/history_window.py:131
+msgid "The GIFs you create appear here."
+msgstr "만든 GIF가 여기에 표시됩니다."
+
+#: src/loop2gif/ui/history_window.py:138
+msgid "Today"
+msgstr "오늘"
+
+#: src/loop2gif/ui/history_window.py:140
+msgid "Yesterday"
+msgstr "어제"
+
+#: src/loop2gif/ui/history_window.py:146
+#, python-brace-format
+msgid "{time} · {width} px · {fps} fps · {length} · {size}"
+msgstr "{time} · {width} px · {fps} fps · {length} · {size}"
+
+#: src/loop2gif/ui/history_window.py:155
+msgid "The GIF was moved or deleted"
+msgstr "GIF가 이동되었거나 삭제되었습니다"
+
+#: src/loop2gif/ui/preferences_window.py:33 src/loop2gif/ui/window.py:255
+msgid "Preferences"
+msgstr "환경설정"
+
+#: src/loop2gif/ui/preferences_window.py:49
+msgid "Appearance"
+msgstr "모양"
+
+#: src/loop2gif/ui/preferences_window.py:56
+msgid "Theme"
+msgstr "테마"
+
+#: src/loop2gif/ui/preferences_window.py:57
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Applies immediately"
+msgstr "즉시 적용됩니다"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Follow system"
+msgstr "시스템 설정 따르기"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Light"
+msgstr "밝게"
+
+#: src/loop2gif/ui/preferences_window.py:58
+msgid "Dark"
+msgstr "어둡게"
+
+#: src/loop2gif/ui/preferences_window.py:69
+msgid "System default"
+msgstr "시스템 기본값"
+
+#: src/loop2gif/ui/preferences_window.py:71
+msgid "Language"
+msgstr "언어"
+
+#: src/loop2gif/ui/preferences_window.py:72
+msgid "Not available during a conversion"
+msgstr "변환 중에는 사용할 수 없습니다"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Save history"
+msgstr "기록 저장"
+
+#: src/loop2gif/ui/preferences_window.py:88
+msgid "Keep a list of the GIFs you create"
+msgstr "만든 GIF 목록을 보관합니다"
+
+#: src/loop2gif/ui/preferences_window.py:94
+msgid "Clear…"
+msgstr "지우기…"
+
+#: src/loop2gif/ui/preferences_window.py:100
+msgid "Remove every entry from the list"
+msgstr "목록의 모든 항목을 삭제합니다"
+
+#: src/loop2gif/ui/settings_form.py:24
+msgid "Drop a file here or choose one"
+msgstr "파일을 여기에 놓거나 선택하세요"
+
+#: src/loop2gif/ui/settings_form.py:25
+msgid "Start (seconds, MM:SS or HH:MM:SS)"
+msgstr "시작 (초, MM:SS 또는 HH:MM:SS)"
+
+#: src/loop2gif/ui/settings_form.py:31 src/loop2gif/ui/settings_form.py:128
+msgid "Width"
+msgstr "너비"
+
+#: src/loop2gif/ui/settings_form.py:32
+msgid "Height"
+msgstr "높이"
+
+#: src/loop2gif/ui/settings_form.py:33
+msgid "X offset"
+msgstr "X 오프셋"
+
+#: src/loop2gif/ui/settings_form.py:34
+msgid "Y offset"
+msgstr "Y 오프셋"
+
+#: src/loop2gif/ui/settings_form.py:113
+msgid "Video"
+msgstr "동영상"
+
+#: src/loop2gif/ui/settings_form.py:114
+msgid "Choose…"
+msgstr "선택…"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Duration"
+msgstr "길이"
+
+#: src/loop2gif/ui/settings_form.py:123
+msgid "Seconds"
+msgstr "초"
+
+#: src/loop2gif/ui/settings_form.py:124
+msgid "Clip"
+msgstr "클립"
+
+#: src/loop2gif/ui/settings_form.py:128 src/loop2gif/ui/settings_form.py:147
+msgid "Pixels"
+msgstr "픽셀"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frame rate"
+msgstr "프레임 속도"
+
+#: src/loop2gif/ui/settings_form.py:129
+msgid "Frames per second"
+msgstr "초당 프레임 수"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Bayer dithering"
+msgstr "Bayer 디더링"
+
+#: src/loop2gif/ui/settings_form.py:132
+msgid "Faster to encode, smaller files"
+msgstr "인코딩이 더 빠르고 파일이 더 작습니다"
+
+#: src/loop2gif/ui/settings_form.py:136
+msgid "Output"
+msgstr "출력"
+
+#: src/loop2gif/ui/settings_form.py:141
+msgid "Crop"
+msgstr "자르기"
+
+#: src/loop2gif/ui/settings_form.py:142
+msgid "Cut a region out of the video before resizing"
+msgstr "크기를 조정하기 전에 동영상의 일부 영역을 잘라냅니다"
+
+#: src/loop2gif/ui/welcome_window.py:31
+msgid "Welcome to Loop2GIF"
+msgstr "Loop2GIF에 오신 것을 환영합니다"
+
+#: src/loop2gif/ui/welcome_window.py:32
+msgid "Turn any video, or just a part of it, into a GIF in seconds."
+msgstr "모든 동영상이나 그 일부를 몇 초 만에 GIF로 변환하세요."
+
+#: src/loop2gif/ui/welcome_window.py:38
+msgid ""
+"Drop a video on the window or press Choose. Its size and length are read "
+"automatically."
+msgstr "동영상을 창에 놓거나 '선택'을 누르세요. 크기와 길이는 자동으로 읽어 옵니다."
+
+#: src/loop2gif/ui/welcome_window.py:44
+msgid "Set up the clip"
+msgstr "클립 설정"
+
+#: src/loop2gif/ui/welcome_window.py:45
+msgid ""
+"Pick the start time, duration, width and frame rate. You can also crop a "
+"region."
+msgstr "시작 시간, 길이, 너비, 프레임 속도를 고르세요. 일부 영역을 자를 수도 있습니다."
+
+#: src/loop2gif/ui/welcome_window.py:49
+msgid "Fast and light"
+msgstr "빠르고 가볍게"
+
+#: src/loop2gif/ui/welcome_window.py:51
+msgid ""
+"Everything is encoded in one pass at low priority, so your computer stays "
+"responsive. A memory estimate warns you before a heavy job."
+msgstr ""
+"모든 작업은 낮은 우선순위로 한 번에 인코딩되므로 컴퓨터가 계속 부드럽게 동작합니다. 무거운 작업 전에는 메모리 예상치로 미리 알려 "
+"줍니다."
+
+#: src/loop2gif/ui/welcome_window.py:57
+msgid "History and languages"
+msgstr "기록과 언어"
+
+#: src/loop2gif/ui/welcome_window.py:59
+msgid ""
+"Find your past GIFs in History and convert them again with the same "
+"settings. Change the language in Preferences."
+msgstr "이전에 만든 GIF는 기록에서 찾아 같은 설정으로 다시 변환할 수 있습니다. 언어는 환경설정에서 바꿀 수 있습니다."
+
+#: src/loop2gif/ui/welcome_window.py:71
+msgid "Welcome"
+msgstr "환영합니다"
+
+#: src/loop2gif/ui/welcome_window.py:81
+msgid "Back"
+msgstr "이전"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Get Started"
+msgstr "시작하기"
+
+#: src/loop2gif/ui/welcome_window.py:119
+msgid "Next"
+msgstr "다음"
+
+#: src/loop2gif/ui/window.py:36
+#, python-brace-format
+msgid "Needs about {size} of memory. Lower the duration, frame rate or width."
+msgstr "약 {size}의 메모리가 필요합니다. 길이, 프레임 속도 또는 너비를 줄이세요."
+
+#: src/loop2gif/ui/window.py:37
+#, python-brace-format
+msgid "Estimated memory: {size}"
+msgstr "예상 메모리: {size}"
+
+#: src/loop2gif/ui/window.py:77
+msgid "Only local files are supported"
+msgstr "로컬 파일만 지원됩니다"
+
+#: src/loop2gif/ui/window.py:88
+msgid "The original video was not found"
+msgstr "원본 동영상을 찾을 수 없습니다"
+
+#: src/loop2gif/ui/window.py:124
+msgid "The output cannot replace the input video"
+msgstr "출력으로 원본 동영상을 대체할 수 없습니다"
+
+#: src/loop2gif/ui/window.py:135
+msgid "Could not start FFmpeg"
+msgstr "FFmpeg를 시작할 수 없습니다"
+
+#: src/loop2gif/ui/window.py:161
+msgid "Canceled"
+msgstr "취소됨"
+
+#: src/loop2gif/ui/window.py:163
+msgid "Could not create the GIF"
+msgstr "GIF를 만들 수 없습니다"
+
+#: src/loop2gif/ui/window.py:169
+msgid "Could not save the GIF"
+msgstr "GIF를 저장할 수 없습니다"
+
+#: src/loop2gif/ui/window.py:172
+#, python-brace-format
+msgid "GIF saved · {size}"
+msgstr "GIF 저장됨 · {size}"
+
+#: src/loop2gif/ui/window.py:258
+msgid "Welcome Guide"
+msgstr "시작 가이드"
+
+#: src/loop2gif/ui/window.py:258
+msgid "About Loop2GIF"
+msgstr "Loop2GIF 정보"
+
+#: src/loop2gif/ui/window.py:260
+msgid "Quit"
+msgstr "종료"

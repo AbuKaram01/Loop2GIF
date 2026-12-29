@@ -1,0 +1,8 @@
+PyGObject
+
+License:   LGPL-2.1-or-later
+Website:   https://gitlab.gnome.org/GNOME/pygobject
+Use:       Python bindings for GTK, libadwaita and GIO
+
+Provided by the system or by the Flatpak runtime. Not redistributed by Loop2GIF.
+The full LGPL text is in LGPL-2.1.txt.

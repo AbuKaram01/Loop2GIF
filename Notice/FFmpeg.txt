@@ -1,0 +1,15 @@
+FFmpeg
+
+License:   LGPL-2.1-or-later (built without --enable-gpl and --enable-nonfree)
+Copyright: the FFmpeg developers
+Website:   https://ffmpeg.org
+Source:    https://github.com/FFmpeg/FFmpeg (tag n8.1.4)
+Use:       Loop2GIF runs the ffmpeg and ffprobe programs as separate processes.
+           It does not link against FFmpeg.
+
+Flatpak:   A minimal build is made from the source above with the configure
+           options listed in io.github.abukaram01.loop2gif.yaml. To change or
+           replace it, edit the manifest and rebuild.
+
+Some FFmpeg files carry MIT, X11 or BSD-style licenses. See LICENSE.md in the
+FFmpeg source. The full LGPL text is in LGPL-2.1.txt.

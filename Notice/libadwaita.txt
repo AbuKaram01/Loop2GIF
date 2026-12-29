@@ -1,0 +1,8 @@
+libadwaita
+
+License:   LGPL-2.1-or-later
+Website:   https://gitlab.gnome.org/GNOME/libadwaita
+Use:       GNOME widgets and styling
+
+Provided by the system or by the Flatpak runtime. Not redistributed by Loop2GIF.
+The full LGPL text is in LGPL-2.1.txt.

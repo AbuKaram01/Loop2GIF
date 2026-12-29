@@ -1,0 +1,8 @@
+GTK
+
+License:   LGPL-2.1-or-later
+Website:   https://www.gtk.org
+Use:       Toolkit (GTK 4)
+
+Provided by the system or by the Flatpak runtime. Not redistributed by Loop2GIF.
+The full LGPL text is in LGPL-2.1.txt.
